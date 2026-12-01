@@ -8,13 +8,15 @@
     <string name="device_settings_app_name">進階設定</string>
     <string name="screen_gestures_panel_title">手勢</string>
     <string name="touchscreen_gesture_extras">附加功能</string>
-    <string name="touchscreen_gesture_settings_summary">執行各種觸控螢幕手勢嚟進行快速動作</string>
+    <string name="touchscreen_gesture_settings_summary">執行各種觸控螢幕手勢以使用快速動作</string>
     <string name="touchscreen_c_gesture_title">相機</string>
     <string name="touchscreen_c_gesture_summary">畫出「C」以開啟相機</string>
+    <string name="touchscreen_e_gesture_title">電郵</string>
     <string name="touchscreen_e_gesture_summary">畫出「e」以開啟電郵應用程式</string>
     <string name="touchscreen_m_gesture_summary">畫出「M」以開啟訊息應用程式</string>
     <string name="touchscreen_s_gesture_summary">畫出「S」以開啟訊息應用程式</string>
     <string name="touchscreen_v_gesture_summary">畫出「V」以開啟撥號應用程式</string>
+    <string name="touchscreen_w_gesture_title">瀏覽器</string>
     <string name="touchscreen_w_gesture_summary">畫出「W」以開啟瀏覽器應用程式</string>
     <string name="touchscreen_z_gesture_summary">畫出「Z」以切換電筒開關</string>
     <string name="touchscreen_flashlight_gesture_title">電筒</string>
@@ -28,11 +30,15 @@
     <string name="ambient_display_gestures_summary">用來喚醒螢幕的其他手勢</string>
     <string name="ambient_display_summary_on">收到通知時喚醒螢幕</string>
     <string name="ambient_display_summary_off">收到通知時不喚醒螢幕</string>
+    <string name="ambient_display_always_on_title">一律開啟</string>
     <string name="ambient_display_always_on_summary">顯示時間、通知圖示及其他資訊。這會增加電池耗電量。</string>
     <string name="proximity_sensor_title">距離感應器</string>
     <string name="hand_wave_gesture_title">揮手</string>
+    <string name="hand_wave_gesture_summary">揮手時短暫顯示通知</string>
     <string name="hand_wave_gesture_flat_title">偵測方向</string>
     <string name="hand_wave_gesture_flat_summary">僅在手機螢幕朝上、平放於平坦表面時顯示通知</string>
+    <string name="pick_up_gesture_title">拿起裝置</string>
+    <string name="pick_up_wake_gesture_summary">拿起時喚醒裝置</string>
     <string name="pocket_gesture_title">口袋</string>
     <string name="pocket_gesture_summary">從口袋中取出時發出脈動通知</string>
     <string name="proximity_wake_title">接近喚醒</string>
@@ -65,11 +71,14 @@
     <string name="fingerprint_sleep_title">指紋休眠</string>
     <string name="fingerprint_sleep_summary">按下指紋感應器以關閉螢幕</string>
     <string name="high_touch_sensitivity_summary">提高觸控螢幕靈敏度，讓您戴上手套時仍可使用</string>
+    <string name="quick_charge_title">快速充電</string>
     <string name="camera_focus_fix_summary">如果相機無法對焦，請啟用此選項</string>
     <string name="stylus_screen_on_when_removed_title">開啟螢幕</string>
     <string name="stylus_screen_off_when_inserted_title">關閉螢幕</string>
     <string name="stylus_vibrate_title">震動</string>
     <string name="popup_calibration_summary">校正彈出式相機的馬達</string>
+    <string name="doze_brightness_title">Always On Display 亮度</string>
     <string name="alert_slider_mode_none">無</string>
     <string name="alert_slider_mode_dnd_alarms_only">僅限鬧鐘</string>
+    <string name="alert_slider_mute_media_title">將媒體靜音</string>
 </resources>
